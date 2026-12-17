@@ -1,0 +1,51 @@
+{
+    "project": "NEXUS AI",
+    "phase": "Phase 5 Final Evaluation",
+    "evaluation_date": "2026-12-17",
+    "status": "Portfolio-ready prototype; not production-validated",
+    "retrieval": {
+        "dataset_questions": 25,
+        "answerable_questions": 21,
+        "unanswerable_questions": 4,
+        "baseline_document_precision_percent": 88.1,
+        "baseline_document_recall_percent": 88.1,
+        "average_retrieval_time_seconds": 0.0465,
+        "threshold_0_30_answerable_recall_percent": 100,
+        "threshold_0_30_context_bloat_observed": true,
+        "application_threshold_retained": 0.35
+    },
+    "answer_quality": {
+        "selected_questions": 5,
+        "successful": 4,
+        "limitations": "One cross-document comparison exposed retrieval weakness."
+    },
+    "claim_verification": {
+        "supported_claims_correct": 4,
+        "unsupported_claims_correct": 4,
+        "total": 8
+    },
+    "contradiction_detection": {
+        "correct": 4,
+        "total": 4
+    },
+    "cross_document_evidence": {
+        "source_fact_checks_passed": 10,
+        "document_separation_checks_passed": 4,
+        "total_checks": 14,
+        "failed": 0,
+        "gemini_generation_test": "Pending due to API 503 UNAVAILABLE"
+    },
+    "performance_observations": {
+        "average_retrieval_seconds": 0.1486,
+        "average_answer_generation_seconds": 2.2987,
+        "average_total_seconds": 2.4474,
+        "sample_size": 5
+    },
+    "limitations": [
+        "Only two documents evaluated.",
+        "Small controlled claim and contradiction test sets.",
+        "Document-level metrics are not claim-level metrics.",
+        "Gemini cross-document generation test remains pending.",
+        "No production-scale validation."
+    ]
+}

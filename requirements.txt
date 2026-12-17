@@ -1,0 +1,7 @@
+streamlit==1.68.0
+numpy==2.4.6
+faiss-cpu==1.16.1
+sentence-transformers==5.7.0
+google-genai==2.34.0
+pypdf==7.4.0
+python-docx==1.2.0

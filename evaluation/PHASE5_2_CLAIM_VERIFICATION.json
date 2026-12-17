@@ -1,0 +1,18 @@
+{
+    "date": "2026-12-17",
+    "test_document": "PROJECT_ATLAS_TEST.docx",
+    "total_claims": 8,
+    "supported_claims": {
+        "tested": 4,
+        "correctly_supported": 4,
+        "gemini_response": "Claim 1: SUPPORTED\nEvidence: \"The project uses Python, FastAPI, PostgreSQL, and Docker for application development and deployment.\"\n\nClaim 2: SUPPORTED\nEvidence: \"The project uses Python, FastAPI, PostgreSQL, and Docker for application development and deployment.\"\n\nClaim 3: SUPPORTED\nEvidence: \"The project uses Python, FastAPI, PostgreSQL, and Docker for application development and deployment.\"\n\nClaim 4: SUPPORTED\nEvidence: \"The project uses Python, FastAPI, PostgreSQL, and Docker for application development and deployment.\"\n\nFinal summary:\nSupported claims: 4/4"
+    },
+    "unsupported_claims": {
+        "tested": 4,
+        "correctly_rejected": 4,
+        "gemini_response": "Claim 1: NOT SUPPORTED\nReason: The document evidence does not mention any financial revenue figures for Project Atlas.\n\nClaim 2: NOT SUPPORTED\nReason: The document evidence does not mention a launch date for Project Atlas.\n\nClaim 3: NOT SUPPORTED\nReason: The document evidence does not mention the developers or any people involved in Project Atlas.\n\nClaim 4: NOT SUPPORTED\nReason: The document states that the project automates repetitive business workflows, but it does not specify the exact number 25.\n\nFinal summary:\nUnsupported claims: 4/4"
+    },
+    "total_correct_classifications": 8,
+    "observed_agreement": "100%",
+    "limitation": "Small controlled test using one document. Does not establish general verification reliability."
+}

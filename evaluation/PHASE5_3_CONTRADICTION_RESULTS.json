@@ -1,0 +1,18 @@
+{
+    "date": "2026-12-17",
+    "test": "Contradiction Detection",
+    "source_document": "PROJECT_ATLAS_TEST.docx",
+    "claims_tested": 4,
+    "correctly_classified_as_contradicted": 4,
+    "not_established": 0,
+    "supported": 0,
+    "observed_accuracy": "100%",
+    "claims": [
+        "Project Atlas uses MongoDB instead of PostgreSQL.",
+        "Project Atlas uses Java instead of Python.",
+        "Project Atlas uses Django instead of FastAPI.",
+        "Project Atlas uses Kubernetes instead of Docker."
+    ],
+    "gemini_response": "Based on the document evidence provided:\n\n**Claim 1: Project Atlas uses MongoDB instead of PostgreSQL.**\n- Classification: CONTRADICTED\n- Evidence: \"The project uses Python, FastAPI, PostgreSQL, and Docker for application development and deployment.\"\n\n**Claim 2: Project Atlas uses Java instead of Python.**\n- Classification: CONTRADICTED\n- Evidence: \"The project uses Python, FastAPI, PostgreSQL, and Docker for application development and deployment.\"\n\n**Claim 3: Project Atlas uses Django instead of FastAPI.**\n- Classification: CONTRADICTED\n- Evidence: \"The project uses Python, FastAPI, PostgreSQL, and Docker for application development and deployment.\"\n\n**Claim 4: Project Atlas uses Kubernetes instead of Docker.**\n- Classification: CONTRADICTED\n- Evidence: \"The project uses Python, FastAPI, PostgreSQL, and Docker for application development and deployment.\"\n\n***\n\n**Category Counts:**\n- CONTRADICTED: 4\n- NOT ESTABLISHED: 0\n- SUPPORTED: 0",
+    "limitation": "Small controlled test using one document and four claims. Does not establish general contradiction detection reliability."
+}

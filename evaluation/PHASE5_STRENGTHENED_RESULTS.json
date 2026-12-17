@@ -1,0 +1,58 @@
+{
+    "baseline_metrics": {
+        "evaluation_date": "2026-12-17",
+        "total_questions": 25,
+        "answerable_questions": 21,
+        "unanswerable_questions": 4,
+        "average_precision": 0.881,
+        "average_recall": 0.881,
+        "unanswerable_retrieval_rate": 1.0,
+        "average_retrieval_time_seconds": 0.0465
+    },
+    "evaluation_findings": {
+        "baseline_retrieval": {
+            "threshold": 0.35,
+            "average_precision": "88.10%",
+            "average_recall": "88.10%",
+            "average_retrieval_time": "0.0465 seconds"
+        },
+        "threshold_experiment": {
+            "threshold": 0.3,
+            "answerable_document_recall": "100%",
+            "observation": "Lower threshold retrieved more relevant documents, but also increased irrelevant retrieved chunks."
+        },
+        "unanswerable_tests": {
+            "passed": 4,
+            "total": 4,
+            "result": "All four test answers correctly stated that the requested information was unavailable."
+        },
+        "answer_quality_tests": {
+            "passed": 4,
+            "total": 5,
+            "failed_test": "Cross-document technology comparison: Banking Dashboard technical details were not retrieved."
+        },
+        "cross_document_test": {
+            "result": "Partially successful",
+            "atlas_technologies": [
+                "Python",
+                "FastAPI",
+                "PostgreSQL",
+                "Docker"
+            ],
+            "banking_dashboard_technologies": [
+                "Microsoft Power BI Desktop",
+                "CSV and Excel",
+                "MySQL or SQL Server",
+                "Windows 11"
+            ],
+            "issue": "The selected Banking Dashboard chunk was an overview rather than its technical-details section."
+        },
+        "limitations": [
+            "Evaluation uses only 25 questions and two documents.",
+            "Cross-document evaluation has only three questions.",
+            "The Atlas test document contains only two chunks.",
+            "Document-level precision and recall do not prove that every answer claim is supported by its source.",
+            "Results do not establish production-level accuracy."
+        ]
+    }
+}

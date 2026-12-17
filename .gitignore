@@ -1,0 +1,38 @@
+# API keys and secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+secrets.toml
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+venv/
+.venv/
+env/
+
+# Uploaded documents
+uploads/
+uploaded_documents/
+*.pdf
+*.docx
+
+# Vector database and generated data
+vector_database/
+data/
+*.faiss
+*.index
+real_document_metadata.json
+
+# Google Colab
+.ipynb_checkpoints/
+.config/
+
+# Logs and temporary files
+*.log
+*.tmp
+.DS_Store
